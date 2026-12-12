@@ -1,0 +1,6 @@
+@GestionProductos.Tests__HostAddress = http://localhost:5195
+
+GET {{GestionProductos.Tests__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
